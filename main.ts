@@ -1,8 +1,8 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// Fake-helpful advice for the long adult-life loading screen.
+// Fake-helpful advice: make bedtime, not willpower, force the fold.
 const tip =
-  "Tip: Folding laundry straight from the chair is advanced play; most adults just unlock a second chair and call it storage.";
+  "Tip: Dump clean laundry on your bed, not the chair—you can ignore furniture, but bedtime starts a folding boss fight.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", tip, "utf8");
